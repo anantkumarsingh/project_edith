@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-edith"
+version = "0.1.0"
+description = "A local-first, approval-gated personal AI assistant"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+edith = "edith.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

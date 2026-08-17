@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Runtime data must never live in the source repository.
+.edith-state/
+models/
+playwright/.auth/
+
+# Private Codex continuity files stay local and must never reach GitHub.
+[Cc][Oo][Dd][Ee][Xx]_[Cc][Oo][Nn][Tt][Ee][Xx][Tt]*
+[Cc][Oo][Dd][Ee][Xx]_[Ss][Ee][Ss][Ss][Ii][Oo][Nn]_*
